@@ -1,4 +1,4 @@
-# EdBytes Milestone 3: A Word Report from a Text File
+# Word Report: A Word Report from a Text File
 
 This project reads the supplied UTF-8 sample notes and prints their line count, word count, and five most common cleaned words. It uses only Python's standard library.
 
