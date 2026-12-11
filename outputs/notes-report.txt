@@ -1,0 +1,9 @@
+Word report for notes.txt
+Line count: 11
+Word count: 108
+Five most common cleaned words:
+  the: 8
+  and: 6
+  reading: 5
+  books: 4
+  library: 3
